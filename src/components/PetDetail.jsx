@@ -20,7 +20,7 @@ export function PetDetail({ pet, onClose }) {
   }, [photos.length, onClose]);
 
   useEffect(() => {
-    window.addEventListener("keydown", onKey);
+    window.addEventListener("keydown", onKey);      
     return () => window.removeEventListener("keydown", onKey);
   }, [onKey]);
 
